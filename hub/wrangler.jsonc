@@ -1,0 +1,7 @@
+{
+  // Product Hub admin under hub.<account>.workers.dev. Same code as the artvibes Worker (../src/index.js).
+  // In the dashboard this Worker builds from branch "cloudflare" with root directory "hub".
+  "name": "hub",
+  "main": "../src/index.js",
+  "compatibility_date": "2026-11-01"
+}
