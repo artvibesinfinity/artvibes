@@ -1,6 +1,6 @@
 {
-  // Static copy of The Artvibes, served by Cloudflare. "name" must match the Worker in the dashboard.
+  // Proxy to the live WordPress on the VPS. "name" must match the Worker in the dashboard.
   "name": "artvibes",
-  "compatibility_date": "2026-11-01",
-  "assets": { "directory": "./public", "not_found_handling": "404-page" }
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01"
 }
